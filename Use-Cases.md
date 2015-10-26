@@ -9,7 +9,7 @@ Use cases för minlista.se beskrivs nedan.
 4. Systemet sparar användaren och tilldelar den en unik url.
 5. Systemet gör en redirect till användarens unika url, och presenterar ett välkomstmeddelande.
 
-#UC2: Besök personlig sida, via unik url
+#UC2: Besök personlig sida via unik url
 ## Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
 
