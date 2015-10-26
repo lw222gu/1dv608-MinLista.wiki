@@ -29,14 +29,16 @@ Use cases för minlista.se beskrivs nedan.
 * Användaren besöker sin personliga sida. Se UC2.
 
 ##Huvudscenario
-1. Startar när...
-2. 
-3. 
-4. 
-5. 
+1. Startar när användaren vill lägga till en punkt till sin generella lista.
+2. Systemet presenterar ett formulär för att lägga till punkt till listan.
+3. Systemet ber om innehåll till punkten.
+4. Användaren fyller i innehållet och klickar på "Spara!".
+5. Systemet sparar punkten.
+6. Systemet gör en redirect till användarens personliga sida, där punkten nu finns tillagd i listan.
 
 ##Alternativa scenarion
-* 
+* 4a. Användaren klickar på "Spara!" utan att fylla i något i formuläret.
+   1. Systemet presenterar felmeddelandet "Du angav inte något innehåll. Prova igen!".
 
 #UC4: Ta bort punkt från generell lista
 ##Villkor
