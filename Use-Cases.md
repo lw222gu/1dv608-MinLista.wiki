@@ -23,7 +23,7 @@ Use cases för minlista.se beskrivs nedan.
 * 3a. Systemet kan inte matcha det personliga id:t i url:en mot en existerande användare.
    1. Systemet skickar användaren till startsidan minlista.se.
 
-#UC3: Lägg till en punkt till generell lista
+#UC3: Lägg till punkt till generell lista
 ##Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
 * Användaren besöker sin personliga sida. Se UC2.
@@ -38,7 +38,7 @@ Use cases för minlista.se beskrivs nedan.
 ##Alternativa scenarion
 * 
 
-#UC4: Ta bort en punkt från generell lista
+#UC4: Ta bort punkt från generell lista
 ##Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
 * Användaren besöker sin personliga sida. Se UC2.
@@ -50,6 +50,6 @@ Use cases för minlista.se beskrivs nedan.
 ##Alternativa scenarion
 * 
 
-#UC5: Lägg till en länk i länklista
+#UC5: Lägg till länk i länklista
 
-#UC6: Ta bort en länk från länklista
+#UC6: Ta bort länk från länklista
