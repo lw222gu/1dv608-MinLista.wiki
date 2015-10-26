@@ -22,3 +22,11 @@ Användaren är registrerad och har en unik url. Se UC1.
 ## Alternativa scenarion
 * 3a. Systemet kan inte matcha det personliga id:t i url:en mot en existerande användare.
    1. Systemet skickar användaren till startsidan minlista.se.
+
+#UC3: Användaren vill lägga till en punkt i sin generella lista
+
+#UC4: Användaren vill ta bort en punkt från sin generella lista
+
+#UC5: Användaren vill lägga till en länk i sin länklista
+
+#UC6: Användaren vill ta bort en länk från sin länklista
