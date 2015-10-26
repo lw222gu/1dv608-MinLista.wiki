@@ -1,1 +1,3 @@
-Vision will be written here.
+# Bakgrund och problembeskrivning
+
+Minlista.se finns för att möjliggöra för användare att hela tiden ha en aktiv lista på saker och ting online. Som användare registrerar du dig och får en unik länk som gör att du kommer åt din personliga sida vid olika tillfällen. På din personliga sida har du möjlighet att dels ha en lista över lite vad som helst, och dels ha en lista med länkar du alltid vill ha nära till hands.
