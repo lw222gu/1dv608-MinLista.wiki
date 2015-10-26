@@ -14,3 +14,11 @@ Use cases för minlista.se beskrivs nedan.
 Användaren är registrerad och har en unik url. Se UC1.
 
 ##Huvudscenario
+1. Startar när användaren vill besöka sin personliga sida.
+2. Användaren anger sin unika url i webbläsaren.
+3. Systemet läser in det unika id:t som finns i url:en.
+4. Systemet visar användarens personliga sida.
+
+## Alternativa scenarion
+* 3a. Systemet kan inte matcha det personliga id:t i url:en mot en existerande användare
+** i. Systemet skickar användaren till startsidan minlista.se.
