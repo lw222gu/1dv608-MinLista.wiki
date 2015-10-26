@@ -39,6 +39,16 @@ Use cases för minlista.se beskrivs nedan.
 * 
 
 #UC4: Användaren vill ta bort en punkt från sin generella lista
+##Villkor
+* Användaren är registrerad och har en unik url. Se UC1.
+* Användaren besöker sin personliga sida. Se UC2.
+* Användaren har lagt till minst en punkt i sin generella lista. Se UC3.
+
+##Huvudscenario
+1. Startar när...
+
+##Alternativa scenarion
+* 
 
 #UC5: Användaren vill lägga till en länk i sin länklista
 
