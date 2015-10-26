@@ -9,7 +9,7 @@ Use cases för minlista.se beskrivs nedan.
 4. Systemet sparar användaren och tilldelar den en unik url.
 5. Systemet gör en redirect till användarens unika url, och presenterar ett välkomstmeddelande.
 
-#UC2: Användaren besöker sin personliga sida, via sin unika url
+#UC2: Besök sin personlig sida, via unik url
 ## Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
 
@@ -23,7 +23,7 @@ Use cases för minlista.se beskrivs nedan.
 * 3a. Systemet kan inte matcha det personliga id:t i url:en mot en existerande användare.
    1. Systemet skickar användaren till startsidan minlista.se.
 
-#UC3: Användaren vill lägga till en punkt i sin generella lista
+#UC3: Lägg till en punkt till generell lista
 ##Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
 * Användaren besöker sin personliga sida. Se UC2.
@@ -38,7 +38,7 @@ Use cases för minlista.se beskrivs nedan.
 ##Alternativa scenarion
 * 
 
-#UC4: Användaren vill ta bort en punkt från sin generella lista
+#UC4: Ta bort en punkt från generell lista
 ##Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
 * Användaren besöker sin personliga sida. Se UC2.
@@ -50,6 +50,6 @@ Use cases för minlista.se beskrivs nedan.
 ##Alternativa scenarion
 * 
 
-#UC5: Användaren vill lägga till en länk i sin länklista
+#UC5: Lägg till en länk i länklista
 
-#UC6: Användaren vill ta bort en länk från sin länklista
+#UC6: Ta bort en länk från länklista
