@@ -11,7 +11,7 @@ Use cases för minlista.se beskrivs nedan.
 
 #UC2: Användaren besöker sin personliga sida, via sin unika url
 ## Villkor
-Användaren är registrerad och har en unik url. Se UC1.
+* Användaren är registrerad och har en unik url. Se UC1.
 
 ##Huvudscenario
 1. Startar när användaren vill besöka sin personliga sida.
@@ -25,8 +25,8 @@ Användaren är registrerad och har en unik url. Se UC1.
 
 #UC3: Användaren vill lägga till en punkt i sin generella lista
 ##Villkor
-Användaren är registrerad och har en unik url. Se UC1.
-Användaren besöker sin personliga sida. Se UC2.
+* Användaren är registrerad och har en unik url. Se UC1.
+* Användaren besöker sin personliga sida. Se UC2.
 
 ##Huvudscenario
 1. Startar när...
@@ -36,6 +36,7 @@ Användaren besöker sin personliga sida. Se UC2.
 5. 
 
 ##Alternativa scenarion
+* 
 
 #UC4: Användaren vill ta bort en punkt från sin generella lista
 
