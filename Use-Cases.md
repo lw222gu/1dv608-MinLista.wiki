@@ -24,6 +24,18 @@ Användaren är registrerad och har en unik url. Se UC1.
    1. Systemet skickar användaren till startsidan minlista.se.
 
 #UC3: Användaren vill lägga till en punkt i sin generella lista
+##Villkor
+Användaren är registrerad och har en unik url. Se UC1.
+Användaren besöker sin personliga sida. Se UC2.
+
+##Huvudscenario
+1. Startar när...
+2. 
+3. 
+4. 
+5. 
+
+##Alternativa scenarion
 
 #UC4: Användaren vill ta bort en punkt från sin generella lista
 
