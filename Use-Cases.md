@@ -20,5 +20,5 @@ Användaren är registrerad och har en unik url. Se UC1.
 4. Systemet visar användarens personliga sida.
 
 ## Alternativa scenarion
-* 3a. Systemet kan inte matcha det personliga id:t i url:en mot en existerande användare
-** Systemet skickar användaren till startsidan minlista.se.
+* 3a. Systemet kan inte matcha det personliga id:t i url:en mot en existerande användare.
+   * Systemet skickar användaren till startsidan minlista.se.
