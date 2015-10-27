@@ -42,3 +42,20 @@ Kontrollera att en användare kan skapas utan ett namn.
 * Till höger visas:
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
+
+# T 1.4, registrera en användare med otillåtna tecken tar bort tecknen
+Kontrollera att en användare kan skapas även om den skrivit taggar i namnfältet, men att taggarna tas bort.
+
+## Input
+* Testfall T 1.1
+* Fyll i namnet "<p>Lisa</p>" i formuläret.
+* Klicka på "Skapa din listsida!".
+
+## Output
+* Texten "Välkommen tillbaka Lisa!" visas.
+* Till vänster visas: 
+   * Formulär för att skapa poster i den generella listan.
+   * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.".
+* Till höger visas:
+   * Formulär för att lägga till länkar till länklistan.
+   * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
