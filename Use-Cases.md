@@ -49,10 +49,13 @@ Use cases för minlista.se beskrivs nedan.
 * Användaren har lagt till minst en punkt i sin generella lista. Se UC3.
 
 ##Huvudscenario
-1. Startar när...
-
-##Alternativa scenarion
-* 
+1. Startar när användaren vill ta bort en punkt i sin generella lista.
+2. Systemet presenterar en knapp för att redigera sin personliga lista.
+3. Användaren klickar på "Redigera listan".
+4. Systemet laddar om sidan och visar information om hur en post raderas, samt en knapp för att gå tillbaka.
+5. Användaren klickar på den post den vill ta bort.
+6. Systemet raderar posten, och stannar kvar i redigeraläge.
+7. Användaren klickar på "Tillbaka" för att komma tillbaka till sin personliga sida.
 
 #UC5: Lägg till länk i länklista
 
