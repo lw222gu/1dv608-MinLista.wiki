@@ -54,7 +54,7 @@ Use cases för minlista.se beskrivs nedan.
 3. Användaren klickar på "Redigera listan".
 4. Systemet laddar om sidan och visar information om hur en post raderas, samt en knapp för att gå tillbaka.
 5. Användaren klickar på den post den vill ta bort.
-6. Systemet raderar posten, och stannar kvar i redigeraläge.
+6. Systemet raderar posten, och stannar kvar i redigeraläge för generell lista.
 7. Användaren klickar på "Tillbaka" för att komma tillbaka till sin personliga sida.
 
 #UC5: Lägg till länk i länklista
@@ -77,3 +77,16 @@ Use cases för minlista.se beskrivs nedan.
    1. Systemet rensar bort html-taggarna och sparar övrigt innehåll som en länk.
 
 #UC6: Ta bort länk från länklista
+##Villkor
+* Användaren är registrerad och har en unik url. Se UC1.
+* Användaren besöker sin personliga sida. Se UC2.
+* Användaren har lagt till minst en länk i sin länklista. Se UC5.
+
+##Huvudscenario
+1. Startar när användaren vill ta bort en länk i sin länklista.
+2. Systemet presenterar en knapp för att redigera länklista.
+3. Användaren klickar på "Redigera länkar".
+4. Systemet laddar om sidan och visar information om hur en länk raderas, samt en knapp för att gå tillbaka.
+5. Användaren klickar på den länk den vill ta bort.
+6. Systemet raderar länken, och stannar kvar i redigeraläge för länkar.
+7. Användaren klickar på "Tillbaka" för att komma tillbaka till sin personliga sida.
