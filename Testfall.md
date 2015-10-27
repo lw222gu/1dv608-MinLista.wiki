@@ -20,7 +20,7 @@ Kontrollera att en användare kan skapas med namn.
 ## Output
 * En redirect sker till en personlig url.
 * Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=562fc25696c99. 
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
    * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.".
@@ -39,7 +39,7 @@ Kontrollera att en användare kan skapas utan ett namn.
 ## Output
 * En redirect sker till en personlig url.
 * Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=562fc25696c99. 
-* Texten "Välkommen tillbaka!" visas.
+* Texten "Hej! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
    * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.".
@@ -58,7 +58,7 @@ Kontrollera att en användare kan skapas även om den skrivit taggar i namnfält
 ## Output
 * En redirect sker till en personlig url.
 * Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=562fc25696c99. 
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
    * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.".
@@ -73,7 +73,7 @@ Kontrollera att en registrerad användare kan navigera till sin personliga sida.
 * Användaren anger sin personliga url, exempelvis minlista.se/index.php?url=562fc25696c99
 
 ## Output
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
    * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.", alternativt en lista av poster (beroende på om användaren sparat några poster sen tidigare).
@@ -98,7 +98,7 @@ Kontrollera att det är möjligt att lägga till post till generell lista.
 * Användaren fyller i "Lämna in projekt" i formuläret till vänster och klickar på "Spara!".
 
 ## Output
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
    * En lista med posten "Lämna in projekt".
@@ -113,7 +113,7 @@ Kontrollera att det inte är möjligt att lägga till en tom post till generell 
 * Användaren lämnar formuläret till vänster tomt och klickar på "Spara!".
 
 ## Output
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Texten "Du angav inte något innehåll. Prova igen!".
    * Formulär för att skapa poster i den generella listan.
@@ -129,7 +129,7 @@ Kontrollera att det inte är möjligt att lägga till en post som innehåller ot
 * Användaren fyller i "`<p>Lämna in projekt</p>`" i formuläret till vänster och klickar på "Spara!".
 
 ## Output
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
    * En lista som innehåller minst posten "Lämna in projekt".
@@ -159,7 +159,7 @@ Kontrollera att det är möjligt att lägga till en länk till länklistan.
 * Användaren fyller i "webbprogrammerare.se" i formuläret till höger och klickar på "Spara!".
 
 ## Output
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Se output testfall T 2.1.
 * Till höger visas:
@@ -174,7 +174,7 @@ Kontrollera att det inte är möjligt att lägga till en tom länk till länklis
 * Användaren lämnar formuläret till höger tomt och klickar på "Spara!".
 
 ## Output
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Se output testfall T 2.1.
 * Till höger visas:
@@ -190,7 +190,7 @@ Kontrollera att det inte är möjligt att lägga till en länk som innehåller o
 * Användaren fyller i "`<p>webbprogrammerare.se</p>`" i formuläret till höger och klickar på "Spara!".
 
 ## Output
-* Texten "Välkommen tillbaka Lisa!" visas.
+* Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Se output testfall T 2.1.
 * Till höger visas:
