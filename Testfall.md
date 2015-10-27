@@ -66,7 +66,7 @@ Kontrollera att en användare kan skapas även om den skrivit taggar i namnfält
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
 
-# T 2.1, navigera till personlig sida fungerar
+# T 2.1, navigera till personlig sida med korrekt url fungerar
 Kontrollera att en registrerad användare kan navigera till sin personliga sida.
 
 ## Input
@@ -80,3 +80,12 @@ Kontrollera att en registrerad användare kan navigera till sin personliga sida.
 * Till höger visas:
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.", alternativt en lista av länkar (beroende på om användaren sparat några länkar sen tidigare).
+
+# T 2.2, navigera till personlig sida med felaktig url fungerar inte
+Kontrollera att det inte går att navigera till en användarsida som inte finns registrerad.
+
+# Input
+* Användaren anger en felaktig url, exempelvis minlista.se/index.php?url=Lisa
+
+# Output
+* Se output för testfall T 1.1. (Användaren skickas till minlista.se.)
