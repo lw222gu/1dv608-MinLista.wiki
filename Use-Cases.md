@@ -39,6 +39,8 @@ Use cases för minlista.se beskrivs nedan.
 ##Alternativa scenarion
 * 4a. Användaren klickar på "Spara!" utan att fylla i något i formuläret.
    1. Systemet presenterar felmeddelandet "Du angav inte något innehåll. Prova igen!".
+* 4b. Användaren skriver in html-taggar
+   1. Systemet rensar bort html-taggarna och sparar övrigt innehåll som en punkt.
 
 #UC4: Ta bort punkt från generell lista
 ##Villkor
