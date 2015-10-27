@@ -43,7 +43,7 @@ Kontrollera att en användare kan skapas utan ett namn.
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
 
-# T 1.4, registrera en användare med otillåtna tecken tar bort tecknen
+# T 1.4, registrera en användare med otillåtna tecken tar bort de otillåtna tecknen
 Kontrollera att en användare kan skapas även om den skrivit taggar i namnfältet, men att taggarna tas bort.
 
 ## Input
