@@ -84,8 +84,8 @@ Kontrollera att en registrerad användare kan navigera till sin personliga sida.
 # T 2.2, navigera till personlig sida med felaktig url fungerar inte
 Kontrollera att det inte går att navigera till en användarsida som inte finns registrerad.
 
-# Input
+## Input
 * Användaren anger en felaktig url, exempelvis minlista.se/index.php?url=Lisa
 
-# Output
+## Output
 * Se output för testfall T 1.1. (Användaren skickas till minlista.se.)
