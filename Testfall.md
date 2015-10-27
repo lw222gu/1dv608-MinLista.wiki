@@ -9,6 +9,8 @@ Normal navigering till sidan. Sidan visas.
 * Sidan visas med ett välkomstmeddelande: "Välkommen till Min lista! Här kan du skapa just listor. En lista för lite vad som helst, och en lista med länkar du vill ha nära tillhands. Fyll i ditt namn till höger och klicka på den stora knappen så är du igång. Kom ihåg att spara adressen du länkas vidare till - det är nämligen så du kommer åt dina listor senare. Ett tips är att spara den som startsida i webbläsaren, eller som ett bokmärke.".
 * Formulär för att fylla i namn visas, samt en knapp med texten "Skapa din listsida!".
 
+![](https://github.com/lw222gu/1dv608-ILikeIt/blob/master/Test%20case%20images/1.1.png)
+
 # T 1.2, registrera en användare med namn
 Kontrollera att en användare kan skapas med namn.
 
@@ -148,8 +150,6 @@ Kontrollera att en post från generella listan kan tas bort.
 
 ## Output
 * Användaren befinner sig fortfarande i redigeravyn, men posten "Lämna in projekt" har försvunnit från listan.
-
-------------------------
 
 # T 5.1, lägg till länk till länklista fungerar
 Kontrollera att det är möjligt att lägga till en länk till länklistan.
