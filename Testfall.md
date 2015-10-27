@@ -48,7 +48,7 @@ Kontrollera att en användare kan skapas även om den skrivit taggar i namnfält
 
 ## Input
 * Testfall T 1.1
-* Fyll i namnet "<p>Lisa</p>" i formuläret.
+* Fyll i namnet "`<p>Lisa</p>`" i formuläret.
 * Klicka på "Skapa din listsida!".
 
 ## Output
