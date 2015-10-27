@@ -120,3 +120,18 @@ Kontrollera att det inte är möjligt att lägga till en tom post till generell 
    * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.", alternativt en lista av gamla poster (beroende på om användaren sparat några poster sen tidigare).
 * Till höger visas:
    * Se output testfall T 2.1.
+
+# T 3.3, lägg till post med otillåtna tecken till generell lista fungerar inte.
+Kontrollera att det inte är möjligt att lägga till en post som innehåller otillåtna tecken till generell lista.
+
+## Input
+* Testfall T 2.1
+* Användaren fyller i "`<p>Lämna in projekt</p>`" i formuläret till vänster och klickar på "Spara!".
+
+## Output
+* Texten "Välkommen tillbaka Lisa!" visas.
+* Till vänster visas: 
+   * Formulär för att skapa poster i den generella listan.
+   * En lista som innehåller minst posten "Lämna in projekt".
+* Till höger visas:
+   * Se output testfall T 2.1.
