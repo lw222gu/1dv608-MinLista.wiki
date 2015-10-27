@@ -25,3 +25,20 @@ Kontrollera att en användare kan skapas med namn.
 * Till höger visas:
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
+
+# T 1.3, registrera en användare utan namn
+Kontrollera att en användare kan skapas utan ett namn.
+
+## Input
+* Testfall T 1.1
+* Lämna formuläret tomt.
+* Klicka på "Skapa din listsida!".
+
+## Output
+* Texten "Välkommen tillbaka!" visas.
+* Till vänster visas: 
+   * Formulär för att skapa poster i den generella listan.
+   * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.".
+* Till höger visas:
+   * Formulär för att lägga till länkar till länklistan.
+   * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
