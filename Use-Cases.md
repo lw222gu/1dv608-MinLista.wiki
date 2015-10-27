@@ -9,6 +9,12 @@ Use cases för minlista.se beskrivs nedan.
 4. Systemet sparar användaren och tilldelar den en unik url.
 5. Systemet gör en redirect till användarens unika url, och presenterar ett välkomstmeddelande.
 
+## Alternativa scenarion
+* 3a. Användaren lämnar fältet för namn tomt och klickar på "Spara!".
+   1. Systemet sparar användaren utan ett namn.
+* 3b. Användaren skriver in html-taggar och klickar på "Spara!".
+   1. Systemet rensar bort html-taggarna och sparar övrigt innehåll som en punkt.
+
 #UC2: Besök personlig sida
 ## Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
@@ -23,18 +29,18 @@ Use cases för minlista.se beskrivs nedan.
 * 3a. Systemet kan inte matcha det personliga id:t i url:en mot en existerande användare.
    1. Systemet skickar användaren till startsidan minlista.se.
 
-#UC3: Lägg till punkt till generell lista
+#UC3: Lägg till post till generell lista
 ##Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
 * Användaren besöker sin personliga sida. Se UC2.
 
 ##Huvudscenario
-1. Startar när användaren vill lägga till en punkt till sin generella lista.
-2. Systemet presenterar ett formulär för att lägga till punkt till listan.
-3. Systemet ber om innehåll till punkten.
+1. Startar när användaren vill lägga till en post till sin generella lista.
+2. Systemet presenterar ett formulär för att lägga till post till listan.
+3. Systemet ber om innehåll till posten.
 4. Användaren fyller i innehållet och klickar på "Spara!".
-5. Systemet sparar punkten.
-6. Systemet gör en redirect till användarens personliga sida, där punkten nu finns tillagd i listan.
+5. Systemet sparar posten.
+6. Systemet gör en redirect till användarens personliga sida, där posten nu finns tillagd i listan.
 
 ##Alternativa scenarion
 * 4a. Användaren klickar på "Spara!" utan att fylla i något i formuläret.
@@ -46,10 +52,10 @@ Use cases för minlista.se beskrivs nedan.
 ##Villkor
 * Användaren är registrerad och har en unik url. Se UC1.
 * Användaren besöker sin personliga sida. Se UC2.
-* Användaren har lagt till minst en punkt i sin generella lista. Se UC3.
+* Användaren har lagt till minst en post i sin generella lista. Se UC3.
 
 ##Huvudscenario
-1. Startar när användaren vill ta bort en punkt i sin generella lista.
+1. Startar när användaren vill ta bort en post i sin generella lista.
 2. Systemet presenterar en knapp för att redigera sin personliga lista.
 3. Användaren klickar på "Redigera listan".
 4. Systemet laddar om sidan och visar information om hur en post raderas, samt en knapp för att gå tillbaka.
