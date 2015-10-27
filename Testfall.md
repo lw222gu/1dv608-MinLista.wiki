@@ -18,6 +18,8 @@ Kontrollera att en användare kan skapas med namn.
 * Klicka på "Skapa din listsida!".
 
 ## Output
+* En redirect sker till en personlig url.
+* Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=562fc25696c99. 
 * Texten "Välkommen tillbaka Lisa!" visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
@@ -35,6 +37,8 @@ Kontrollera att en användare kan skapas utan ett namn.
 * Klicka på "Skapa din listsida!".
 
 ## Output
+* En redirect sker till en personlig url.
+* Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=562fc25696c99. 
 * Texten "Välkommen tillbaka!" visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
@@ -52,6 +56,8 @@ Kontrollera att en användare kan skapas även om den skrivit taggar i namnfält
 * Klicka på "Skapa din listsida!".
 
 ## Output
+* En redirect sker till en personlig url.
+* Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=562fc25696c99. 
 * Texten "Välkommen tillbaka Lisa!" visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
@@ -59,3 +65,18 @@ Kontrollera att en användare kan skapas även om den skrivit taggar i namnfält
 * Till höger visas:
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
+
+# T 2.1, navigera till personlig sida fungerar
+Kontrollera att en registrerad användare kan navigera till sin personliga sida.
+
+## Input
+* Användaren anger sin personliga url, exempelvis minlista.se/index.php?url=562fc25696c99
+
+## Output
+* Texten "Välkommen tillbaka Lisa!" visas.
+* Till vänster visas: 
+   * Formulär för att skapa poster i den generella listan.
+   * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.", alternativt en lista av poster (beroende på om användaren sparat några poster sen tidigare).
+* Till höger visas:
+   * Formulär för att lägga till länkar till länklistan.
+   * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.", alternativt en lista av länkar (beroende på om användaren sparat några länkar sen tidigare).
