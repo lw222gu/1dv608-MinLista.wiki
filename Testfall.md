@@ -89,3 +89,34 @@ Kontrollera att det inte går att navigera till en användarsida som inte finns 
 
 ## Output
 * Se output för testfall T 1.1. (Användaren skickas till minlista.se.)
+
+# T 3.1, lägg till post till generell lista
+Kontrollera att det är möjligt att lägga till post till generell lista.
+
+## Input
+* Testfall T 2.1
+* Användaren fyller i "Lämna in projekt" i formuläret till vänster och klickar på "Spara!".
+
+## Output
+* Texten "Välkommen tillbaka Lisa!" visas.
+* Till vänster visas: 
+   * Formulär för att skapa poster i den generella listan.
+   * En lista med posten "Lämna in projekt".
+* Till höger visas:
+   * Se output testfall T 2.1.
+
+# T 3.2, lägg till tom post till generell lista fungerar inte.
+Kontrollera att det inte är möjligt att lägga till en tom post till generell lista.
+
+## Input
+* Testfall T 2.1
+* Användaren lämnar formuläret till vänster tomt och klickar på "Spara!".
+
+## Output
+* Texten "Välkommen tillbaka Lisa!" visas.
+* Till vänster visas: 
+   * Texten "Du angav inte något innehåll. Prova igen!".
+   * Formulär för att skapa poster i den generella listan.
+   * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.", alternativt en lista av gamla poster (beroende på om användaren sparat några poster sen tidigare).
+* Till höger visas:
+   * Se output testfall T 2.1.
