@@ -121,7 +121,7 @@ Kontrollera att det inte är möjligt att lägga till en tom post till generell 
 * Till höger visas:
    * Se output testfall T 2.1.
 
-# T 3.3, lägg till post med otillåtna tecken till generell lista fungerar inte.
+# T 3.3, lägg till post med otillåtna tecken till generell lista tar bort otillåtna tecken
 Kontrollera att det inte är möjligt att lägga till en post som innehåller otillåtna tecken till generell lista.
 
 ## Input
@@ -166,7 +166,7 @@ Kontrollera att det är möjligt att lägga till en länk till länklistan.
    * Formulär för att lägga till länkar till länklistan.
    * En lista med länken "webbprogrammerare.se".
 
-# T 3.2, lägg till tom länk till länklistan fungerar inte.
+# T 5.2, lägg till tom länk till länklistan fungerar inte.
 Kontrollera att det inte är möjligt att lägga till en tom länk till länklistan.
 
 ## Input
@@ -178,35 +178,34 @@ Kontrollera att det inte är möjligt att lägga till en tom länk till länklis
 * Till vänster visas: 
    * Se output testfall T 2.1.
 * Till höger visas:
-   * Texten "Du angav ingen länk. Prova igen!".
+* Texten "Du angav ingen länk. Prova igen!".
    * Formulär för att lägga till länk i länklistan.
-   * Texten "Du har inte sparat något i listan ännu. Lägg till poster ovan.", alternativt en lista av gamla poster (beroende på om användaren sparat några poster sen tidigare).
-* Till höger visas:
+   * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.", alternativt en lista av länkar (beroende på om användaren sparat några länkar sen tidigare).
 
-# T 3.3, lägg till post med otillåtna tecken till generell lista fungerar inte.
-Kontrollera att det inte är möjligt att lägga till en post som innehåller otillåtna tecken till generell lista.
+# T 5.3, lägg till länk med otillåtna tecken till länklista fungerar inte tar bort otillåtna tecken.
+Kontrollera att det inte är möjligt att lägga till en länk som innehåller otillåtna tecken till länklista.
 
 ## Input
 * Testfall T 2.1
-* Användaren fyller i "`<p>Lämna in projekt</p>`" i formuläret till vänster och klickar på "Spara!".
+* Användaren fyller i "`<p>webbprogrammerare.se</p>`" i formuläret till höger och klickar på "Spara!".
 
 ## Output
 * Texten "Välkommen tillbaka Lisa!" visas.
 * Till vänster visas: 
-   * Formulär för att skapa poster i den generella listan.
-   * En lista som innehåller minst posten "Lämna in projekt".
-* Till höger visas:
    * Se output testfall T 2.1.
+* Till höger visas:
+   * Formulär för att lägga till länkar i länklistan.
+   * En lista som innehåller minst länken "webbprogrammerare.se".
 
-# T 4.1, ta bort punkt från generell lista fungerar
-Kontrollera att en post från generella listan kan tas bort.
+# T 6.1, ta bort länk från länklista fungerar
+Kontrollera att en länk från länklistan kan tas bort.
 
 ## Input
 * Testfall T 2.1
-* Testfall T 3.1
-* Användaren klickar på knappen "Redigera listan".
-* En ny vy visas med meddelandet "Här kan du välja att ta bort något ur listan genom att klicka på det nedan.".
-* Användaren klickar på posten "Lämna in projekt".
+* Testfall T 5.1
+* Användaren klickar på knappen "Redigera länkar".
+* En ny vy visas med meddelandet "Här kan du välja att ta bort en länk genom att klicka på den nedan.".
+* Användaren klickar på länken "webbprogrammerare.se".
 
 ## Output
-* Användaren befinner sig fortfarande i redigeravyn, men posten "Lämna in projekt" har försvunnit från listan.
+* Användaren befinner sig fortfarande i redigeravyn, men länken "webbprogrammerare.se" har försvunnit från listan.
