@@ -176,7 +176,7 @@ Kontrollera att det är möjligt att lägga till en länk till länklistan.
 
 ![](https://github.com/lw222gu/1dv608-ILikeIt/blob/master/Test%20case%20images/5.1.png)
 
-# T 5.2, lägg till tom länk till länklistan fungerar inte.
+# T 5.2, lägg till tom länk till länklistan fungerar inte
 Kontrollera att det inte är möjligt att lägga till en tom länk till länklistan.
 
 ## Input
