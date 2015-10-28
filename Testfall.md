@@ -30,7 +30,7 @@ Kontrollera att en användare kan skapas med namn.
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
 
-![](https://github.com/lw222gu/1dv608-ILikeIt/blob/master/Test%20case%20images/1.2.png)
+![](https://github.com/lw222gu/1dv608-MinLista/blob/master/Test%20case%20images/1.2.png)
 
 # T 1.3, registrera en användare utan namn
 Kontrollera att en användare kan skapas utan ett namn.
@@ -51,7 +51,7 @@ Kontrollera att en användare kan skapas utan ett namn.
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
 
-![](https://github.com/lw222gu/1dv608-ILikeIt/blob/master/Test%20case%20images/1.3.png)
+![](https://github.com/lw222gu/1dv608-MinLista/blob/master/Test%20case%20images/1.3.png)
 
 # T 1.4, registrera en användare med otillåtna tecken tar bort de otillåtna tecknen
 Kontrollera att en användare kan skapas även om den skrivit taggar i namnfältet, men att taggarna tas bort.
@@ -72,7 +72,7 @@ Kontrollera att en användare kan skapas även om den skrivit taggar i namnfält
    * Formulär för att lägga till länkar till länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.".
 
-![](https://github.com/lw222gu/1dv608-ILikeIt/blob/master/Test%20case%20images/1.4.png)
+![](https://github.com/lw222gu/1dv608-MinLista/blob/master/Test%20case%20images/1.4.png)
 
 # T 2.1, navigera till personlig sida med korrekt url fungerar
 Kontrollera att en registrerad användare kan navigera till sin personliga sida.
@@ -101,7 +101,7 @@ Kontrollera att det inte går att navigera till en användarsida som inte finns 
 # T 3.1, lägg till post till generell lista
 Kontrollera att det är möjligt att lägga till post till generell lista.
 
-![](https://github.com/lw222gu/1dv608-ILikeIt/blob/master/Test%20case%20images/3.1.png)
+![](https://github.com/lw222gu/1dv608-MinLista/blob/master/Test%20case%20images/3.1.png)
 
 ## Input
 * Testfall T 2.1
@@ -174,7 +174,7 @@ Kontrollera att det är möjligt att lägga till en länk till länklistan.
    * Formulär för att lägga till länkar till länklistan.
    * En lista med länken "webbprogrammerare.se".
 
-![](https://github.com/lw222gu/1dv608-ILikeIt/blob/master/Test%20case%20images/5.1.png)
+![](https://github.com/lw222gu/1dv608-MinLista/blob/master/Test%20case%20images/5.1.png)
 
 # T 5.2, lägg till tom länk till länklistan fungerar inte
 Kontrollera att det inte är möjligt att lägga till en tom länk till länklistan.
