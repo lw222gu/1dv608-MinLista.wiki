@@ -21,7 +21,7 @@ Kontrollera att en användare kan skapas med namn.
 
 ## Output
 * En redirect sker till en personlig url.
-* Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=562fc25696c99. 
+* Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=5630577e1f943. 
 * Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
@@ -42,7 +42,7 @@ Kontrollera att en användare kan skapas utan ett namn.
 
 ## Output
 * En redirect sker till en personlig url.
-* Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=562fc25696c99. 
+* Url:ens query string har en parameter enligt url=unik-länk. Exempelvis minlista.se/index.php?url=5630577e1f943. 
 * Texten "Hej! Här hittar du din lista och din länksamling." visas.
 * Till vänster visas: 
    * Formulär för att skapa poster i den generella listan.
@@ -78,7 +78,7 @@ Kontrollera att en användare kan skapas även om den skrivit taggar i namnfält
 Kontrollera att en registrerad användare kan navigera till sin personliga sida.
 
 ## Input
-* Användaren anger sin personliga url, exempelvis minlista.se/index.php?url=562fc25696c99
+* Användaren anger sin personliga url, exempelvis minlista.se/index.php?url=5630577e1f943
 
 ## Output
 * Texten "Hej Lisa! Här hittar du din lista och din länksamling." visas.
@@ -96,7 +96,7 @@ Kontrollera att det inte går att navigera till en användarsida som inte finns 
 * Användaren anger en felaktig url, exempelvis minlista.se/index.php?url=Lisa
 
 ## Output
-* Se output för testfall T 1.1. (Användaren skickas till minlista.se.)
+* Se output för testfall T 1.1.
 
 # T 3.1, lägg till post till generell lista
 Kontrollera att det är möjligt att lägga till post till generell lista.
