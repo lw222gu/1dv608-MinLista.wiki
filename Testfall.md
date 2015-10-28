@@ -192,7 +192,7 @@ Kontrollera att det inte är möjligt att lägga till en tom länk till länklis
    * Formulär för att lägga till länk i länklistan.
    * Texten "Du har inte sparat några länkar ännu. Lägg till länkar ovan.", alternativt en lista av länkar (beroende på om användaren sparat några länkar sen tidigare).
 
-# T 5.3, lägg till länk med otillåtna tecken till länklista fungerar inte tar bort otillåtna tecken.
+# T 5.3, lägg till länk med otillåtna tecken till länklista tar bort otillåtna tecken
 Kontrollera att det inte är möjligt att lägga till en länk som innehåller otillåtna tecken till länklista.
 
 ## Input
