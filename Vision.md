@@ -1,4 +1,4 @@
-Minlista.se finns för att möjliggöra för användare att hela tiden ha en aktiv lista på saker och ting online. Som användare registrerar du dig och får en unik länk som gör att du kommer åt din personliga sida vid olika tillfällen och från olika enheter. Den unika länken gör också att du kan dela sidan med andra, då ingen annan typ av autentisering sker. 
+Minlista.se finns för att möjliggöra för användare att hela tiden ha en aktiv lista på saker och ting online. Som användare registrerar du dig och får en unik länk som gör att du kommer åt din personliga sida vid olika tillfällen. Den unika länken gör också att du kan dela sidan med andra, då ingen annan typ av autentisering sker. 
 
 På din personliga sida har du möjlighet att dels ha en lista över lite vad som helst (det är helt enkelt en lista, och vad du använder den till bestämmer du själv) och dels ha en lista med länkar du alltid vill ha nära till hands.
 
