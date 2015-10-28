@@ -1,0 +1,1 @@
+1. Om en användare sparar en länk som innehåller http:// eller https:// så fungerar inte länkningen vidare från listan.
