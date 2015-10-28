@@ -13,7 +13,7 @@ Use cases för minlista.se beskrivs nedan.
 * 3a. Användaren lämnar fältet för namn tomt och klickar på "Spara!".
    1. Systemet sparar användaren utan ett namn.
 * 3b. Användaren skriver in html-taggar och klickar på "Spara!".
-   1. Systemet rensar bort html-taggarna och sparar övrigt innehåll som en punkt.
+   1. Systemet rensar bort html-taggarna och sparar övrigt innehåll som namn.
 
 #UC2: Besök personlig sida
 ## Villkor
